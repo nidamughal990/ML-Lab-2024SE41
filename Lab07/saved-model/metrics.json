@@ -1,7 +1,0 @@
-{
-  "test_mae_lakh": 1.243241,
-  "test_rmse_lakh": 1.830886,
-  "test_r2": 0.897229,
-  "test_rows": 766,
-  "training_rows": 3062
-}
