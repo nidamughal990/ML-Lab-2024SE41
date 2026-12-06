@@ -1,0 +1,13 @@
+{
+  "algorithm": "Multiple Linear Regression",
+  "train_rows": 16387,
+  "test_rows": 4097,
+  "rows_used": 20484,
+  "mae_lakh": 2.7507,
+  "rmse_lakh": 8.939,
+  "r2": 0.4484,
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42
+  }
+}
