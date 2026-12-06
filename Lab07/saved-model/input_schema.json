@@ -1,0 +1,32 @@
+{
+  "required": [
+    "brand",
+    "model",
+    "condition",
+    "fuel",
+    "city",
+    "transaction_type",
+    "year",
+    "kilometers"
+  ],
+  "features": [
+    "Year",
+    "Log_KM",
+    "Age_Squared",
+    "Age_KM",
+    "Brand",
+    "Model",
+    "Condition",
+    "Fuel",
+    "Registered City",
+    "Transaction Type"
+  ],
+  "year_min": 1915,
+  "year_max": 2020,
+  "km_min": 0,
+  "km_max": 1000000,
+  "conditions": [
+    "New",
+    "Used"
+  ]
+}

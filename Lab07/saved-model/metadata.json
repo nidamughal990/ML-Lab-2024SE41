@@ -1,0 +1,38 @@
+{
+  "project": "AutoVista Pakistan",
+  "source_lab": "Lab 06 \u2014 Multiple Linear Regression",
+  "model_version": "4.0.0",
+  "training_code_version": "4.0.0",
+  "saved_at_utc": "2026-12-06T12:05:42+00:00",
+  "source_dataset": "data/pakistan_used_cars_clean.csv",
+  "source_collection_year": 2020,
+  "age_reference_year": 2020,
+  "algorithm": "sklearn.linear_model.LinearRegression",
+  "features": [
+    "Year",
+    "Log_KM",
+    "Age_Squared",
+    "Age_KM",
+    "Brand",
+    "Model",
+    "Condition",
+    "Fuel",
+    "Registered City",
+    "Transaction Type"
+  ],
+  "target": "Price_lakh",
+  "rows_used": 20484,
+  "brand_count": 23,
+  "model_count": 303,
+  "training_method": "All valid supplied listings; 80/20 held-out split; random_state=42; numeric median imputation; categorical most-frequent imputation; one-hot encoding for Brand, Model, Condition, Fuel, Registered City and Transaction Type; LinearRegression; year, log-mileage and age-mileage features",
+  "software_versions": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0"
+  },
+  "limitations": [
+    "Source listings are historical and collected around 2020.",
+    "The estimate is not a live 2026 dealer quote; exact trim, inspection and market changes can affect value."
+  ]
+}
