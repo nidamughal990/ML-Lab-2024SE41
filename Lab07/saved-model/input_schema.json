@@ -1,0 +1,28 @@
+{
+  "required": [
+    "brand",
+    "model",
+    "condition",
+    "fuel",
+    "city",
+    "year",
+    "kilometers"
+  ],
+  "features": [
+    "Age",
+    "KM_k",
+    "Brand",
+    "Model",
+    "Condition",
+    "Fuel",
+    "Registered City"
+  ],
+  "year_min": 1915,
+  "year_max": 2020,
+  "km_min": 0,
+  "km_max": 1000000,
+  "conditions": [
+    "New",
+    "Used"
+  ]
+}
