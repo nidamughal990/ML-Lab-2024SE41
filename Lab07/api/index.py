@@ -1,2 +1,0 @@
-# Vercel serverless entry point for the FastAPI application.
-from api.main import app
