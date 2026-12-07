@@ -1,0 +1,42 @@
+{
+  "rows": 20484,
+  "columns": [
+    "Brand",
+    "Condition",
+    "Fuel",
+    "KMs Driven",
+    "Model",
+    "Price",
+    "Registered City",
+    "Transaction Type",
+    "Year",
+    "Price_lakh",
+    "Age"
+  ],
+  "unique_values": {
+    "Brand": 23,
+    "Condition": 2,
+    "Fuel": 5,
+    "KMs Driven": 2921,
+    "Model": 303,
+    "Price": 1078,
+    "Registered City": 61,
+    "Transaction Type": 2,
+    "Year": 65,
+    "Price_lakh": 1078,
+    "Age": 65
+  },
+  "missing_values": {
+    "Brand": 0,
+    "Condition": 0,
+    "Fuel": 0,
+    "KMs Driven": 2850,
+    "Model": 0,
+    "Price": 0,
+    "Registered City": 0,
+    "Transaction Type": 0,
+    "Year": 0,
+    "Price_lakh": 0,
+    "Age": 0
+  }
+}
