@@ -1,0 +1,15 @@
+{
+  "required_fields": [
+    "Brand",
+    "Model",
+    "Condition",
+    "Fuel",
+    "Registered City",
+    "Transaction Type",
+    "Year",
+    "KMs Driven"
+  ],
+  "target": "Price_lakh",
+  "target_unit": "PKR lakh",
+  "new_car_mileage_rule": "KMs Driven is set to 0 whenever Condition is New."
+}
