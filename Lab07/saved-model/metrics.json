@@ -1,0 +1,27 @@
+{
+  "evaluation": "80/20 held-out test split; random_state=42",
+  "model": "Multiple Linear Regression",
+  "features": [
+    "Brand",
+    "Model",
+    "Condition",
+    "Fuel",
+    "Registered City",
+    "Transaction Type",
+    "Year",
+    "KMs Driven"
+  ],
+  "test_rows": 4097,
+  "mae_lakh": 2.6347603032793416,
+  "rmse_lakh": 8.637905048270719,
+  "r2": 0.48490681340507114,
+  "absolute_error_90th_percentile_lakh": 4.919062597573787,
+  "note": "The displayed range is an approximate historical error band, not a guaranteed market-price interval.",
+  "software_versions": {
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "joblib": "1.5.3"
+  },
+  "python_version": "3.13.5"
+}
