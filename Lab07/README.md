@@ -1,3 +1,4 @@
+
 # AutoVista – Pakistan Car Price Predictor
 
 A responsive car-price estimation website based on the supplied Lab 06 cleaned dataset and Lab 07 deployment workflow. The interface has no Explore page, no brand logos, and no model photographs. It uses one local car illustration in the Welcome hero only. Brand and model choices are text-only.
@@ -23,3 +24,5 @@ The brand dropdown shows the 18 most frequent car brands in the supplied dataset
 
 ## Estimate disclaimer
 The displayed estimate and range are indicative and are not guaranteed sale prices. Actual prices vary by variant, condition, location, documentation, negotiation and market demand.
+
+click Here to visit my website:[https://autovistapk.vercel.app/]
